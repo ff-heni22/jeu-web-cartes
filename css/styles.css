@@ -1,0 +1,478 @@
+body {
+  padding: 0;
+  margin: 0;
+  font-family: "Rajdhani", sans-serif;
+  background-image: url("../images/conan.gif");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+main {
+  padding: 30px;
+  min-height: 680px;
+}
+
+header,
+footer {
+  background-color: blue;
+  color: white;
+  padding: 10px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-top: 2px solid #f5c900;
+}
+
+#barre-jeu {
+  background-color: #0a1628;
+  color: white;
+  text-align: center;
+  padding: 8px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  border-bottom: 2px solid #f5c900;
+}
+
+form {
+  background-color: rgba(140, 137, 177, 0.64);
+  padding: 15px;
+  border: 2px solid darkblue;
+  border-radius: 12px;
+}
+form h2 {
+  color: darkblue;
+}
+form label {
+  display: block;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: black;
+  margin-bottom: 5px;
+}
+form label::after {
+  content: " :";
+}
+form input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid rgba(214, 209, 209, 0.904);
+  border-radius: 8px;
+  color: darkblue;
+  font-weight: bold;
+}
+form input[type=button] {
+  background: #f5c900;
+  color: black;
+  border: 1px solid black;
+  box-shadow: 0 4px 18px rgba(237, 187, 0, 0.3);
+  margin: 0 2%;
+}
+
+h2 {
+  font-family: "Rajdhani", sans-serif;
+  font-size: 3rem;
+  font-weight: bold;
+  text-align: center;
+  color: rgba(245, 200, 0, 0.6156862745);
+  margin: 1.5rem 0;
+}
+
+div img {
+  width: 90%;
+}
+div .image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+div .image img {
+  width: 70%;
+  border: 2px solid black;
+  border-radius: 12px;
+}
+div .w-70 {
+  border-radius: 10px;
+}
+div .w-70:hover {
+  box-shadow: 0 10px 25px white;
+  transform: translateY(-5px);
+}
+div .img-fluid {
+  width: 70%;
+}
+
+h1 img {
+  width: 25%;
+}
+
+.erreur {
+  color: red;
+  font-size: 14px;
+}
+
+.rouge {
+  border: 2px solid red;
+}
+
+.vert {
+  border: 2px solid green;
+}
+
+.choix_jeu {
+  font-size: 3rem;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 20px;
+  color: darkblue;
+  text-shadow: 0 2px 4px rgba(29, 91, 150, 0.6);
+}
+
+.image {
+  border-radius: 2rem;
+  animation: effetimage 3s ease-in-out infinite;
+}
+
+@keyframes effetimage {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+.quiz-boite {
+  margin: 4%;
+  background: rgba(140, 137, 177, 0.64);
+  border: 5px solid black;
+  border-radius: 15px;
+  padding: 30px;
+  margin-top: 20px;
+}
+.quiz-boite .quiz-titre {
+  color: #0a1628;
+  font-size: 2rem;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  text-align: center;
+  display: block;
+  margin-bottom: 20px;
+}
+
+.question-texte {
+  color: #0a1628;
+  font-size: 1.3rem;
+  margin-bottom: 25px;
+}
+
+.reponses-liste .reponse-item {
+  color: #ffffff;
+  font-size: 1rem;
+  background: rgba(15, 7, 61, 0.6980392157);
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.saisie-groupe {
+  display: block;
+  align-items: center;
+  margin-top: 30px;
+}
+.saisie-groupe .reponse-saisie {
+  background: rgba(0, 0, 0, 0.85);
+  color: #ffffff;
+  font-size: 1.2rem;
+  font-weight: bold;
+  padding: 8px 12px;
+  width: 100px;
+  text-align: center;
+  border-radius: 8px;
+}
+.saisie-groupe .reponse-saisie:focus {
+  border-color: #ffffff;
+}
+.saisie-groupe .bouton-suivant {
+  background: #0a1628;
+  color: #ffffff;
+  padding: 10px 30px;
+  border-radius: 8px;
+  margin-left: 20px;
+}
+.saisie-groupe .bouton-suivant:hover {
+  background: #4fc3f7;
+  color: black;
+}
+
+.question-image {
+  border-radius: 12px;
+  border: 5px solid black;
+  max-width: 100%;
+}
+
+.messagesucces {
+  color: #27ae60;
+  text-align: center;
+}
+
+.messageechec {
+  color: #e74c3c;
+  text-align: center;
+}
+
+.quiz-res,
+#resultat-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  background: rgb(4, 35, 63);
+  border: 2px solid rgba(14, 173, 160, 0.1);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  margin: 20px auto;
+  max-width: 800px;
+  animation: apparition 0.5s ease-out;
+}
+
+.titre-score {
+  font-family: "Trebuchet MS", sans-serif;
+  font-size: 2.5rem;
+  font-weight: bold;
+  font-style: italic;
+  text-align: center;
+  color: #ffffff;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+#texte-resultat img {
+  max-width: 100%;
+}
+
+.resultat {
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 300;
+  padding: 10px;
+  color: #f1f1f1;
+}
+
+.gif-resultat {
+  width: 90%;
+  max-width: 450px;
+  display: block;
+  margin: 25px auto;
+  border-radius: 15px;
+  border: 4px solid white;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease;
+}
+.gif-resultat:hover {
+  transform: scale(1.05);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes apparition {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes pop {
+  0% {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+@keyframes floatText {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+@keyframes clignoter {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+.parametres {
+  display: grid;
+  grid-auto-flow: column;
+  margin: 40px auto;
+  padding: 25px;
+  background: darkblue;
+  border: 5px ridge white;
+  box-shadow: 0 0 15px white;
+  border-radius: 15px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+.parametres h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: white;
+}
+.parametres label {
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: white;
+}
+.parametres input,
+.parametres select {
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(245, 201, 0, 0.35);
+  color: #f5c900;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  margin: 0 10px;
+}
+.parametres #startButton {
+  background: blue;
+  color: white;
+  font-weight: bold;
+  padding: 10px 15px;
+  margin-right: 20px;
+  border-radius: 10px;
+  border: 1px solid white;
+  transform: translateZ(0);
+}
+.parametres #startButton:hover {
+  box-shadow: 0 10px 25px #4fc3f7;
+  transform: translateY(-5px);
+}
+.parametres #endButton {
+  background: darkred;
+  color: white;
+  font-weight: bold;
+  padding: 10px 15px;
+  margin-right: 20px;
+  border-radius: 10px;
+  border: 1px solid white;
+  transform: translateZ(0);
+}
+.parametres #endButton:hover {
+  box-shadow: 0 10px 25px #4fc3f7;
+  transform: translateY(-5px);
+}
+
+#replayButton {
+  background: blue;
+  color: white;
+  font-weight: bold;
+  padding: 10px 15px;
+  margin-top: 15px;
+  border-radius: 10px;
+  border: 1px solid white;
+}
+#replayButton:hover {
+  box-shadow: 0 10px 25px #4fc3f7;
+  transform: translateY(-5px);
+}
+
+.carte {
+  display: flex;
+  border: 1px solid white;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  opacity: 0;
+}
+.carte img {
+  width: 100%;
+  border-radius: 10px;
+}
+.carte:hover {
+  box-shadow: 0 10px 25px goldenrod;
+  transform: translateY(-5px);
+}
+
+#game-container {
+  display: grid;
+  grid-template-columns: 5fr 1fr;
+  background-size: contain;
+  background-position: center;
+  background-attachment: fixed;
+  border: 3px solid wheat;
+  border-radius: 8px;
+}
+
+#grille-jeu {
+  display: grid;
+  grid-auto-rows: 150px;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 10px;
+  padding: 20px;
+}
+
+#panel-jeu {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgba(140, 137, 177, 0.64);
+  border-left: 2px solid white;
+}
+
+div#score,
+div#tentatives {
+  font-size: 3rem;
+  font-weight: bold;
+  color: black;
+}
+
+div#tentatives {
+  font-size: 3rem;
+}
+
+button,
+.parametres {
+  font-family: "Rajdhani", sans-serif;
+}
+
+h1,
+.minuterie,
+.btn {
+  font-family: "Orbitron", sans-serif;
+}
+
+#timer {
+  color: white;
+  font-size: 1.2rem;
+  border: 2px solid wheat;
+  background-color: black;
+  border-radius: 8px;
+}/*# sourceMappingURL=styles.css.map */
